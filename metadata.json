@@ -1,0 +1,5 @@
+{
+  "name": "單字卡",
+  "description": "A Quizlet-like flashcard app with AI image generation for learning.",
+  "requestFramePermissions": []
+}
